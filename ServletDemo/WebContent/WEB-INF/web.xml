@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd" id="WebApp_ID" version="3.0">
+  <display-name>ServletDemo</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+  </welcome-file-list>
+  <!-- <servlet>
+    <servlet-name>FirstSevlet</servlet-name>
+    <servlet-class>com.servlet.FirstSevlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>FirstSevlet</servlet-name>
+    <url-pattern>/com.servlet.FirstSevlet</url-pattern>
+  </servlet-mapping>
+  
+  
+  <servlet>
+    <servlet-name>WelcomeServlet</servlet-name>
+    <servlet-class>com.servlet.WelcomeServlet</servlet-class>
+  </servlet>
+  <servlet-mapping> 
+    <servlet-name>WelcomeServlet</servlet-name>
+    <url-pattern>/com.servlet.WelcomeServlet</url-pattern>
+  </servlet-mapping> -->
+  
+  
+   <servlet>
+    <servlet-name>Datas</servlet-name>
+    <servlet-class>com.student_Detail.Datas</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>Datas</servlet-name>
+    <url-pattern>/com.student_Detail.Datas</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>WebServer</servlet-name>
+    <servlet-class>com.student_Detail.WebServer</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>WebServer</servlet-name>
+    <url-pattern>/com.student_Detail.WebServer</url-pattern>
+  </servlet-mapping>
+</web-app>
